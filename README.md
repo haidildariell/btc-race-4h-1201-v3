@@ -1,9 +1,9 @@
 # BTC Race 4H — layered single-position bot
 
 Entry for the make.fun bounty "BTC Race 4H" (btc-race-4h-20261201-1000).
-Badges: https://make.fun/badge/btc-race-4h-20261201-1000.svg ·
-https://make.fun/badge/btc-race-4h-20261201-1000/haidildariell/btc-race-4h-1201-v3/rank.svg ·
-https://make.fun/badge/btc-race-4h-20261201-1000/haidildariell/btc-race-4h-1201-v3/reward.svg
+[![Bounty](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/haidildariell/btc-race-4h-1201-v3/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/haidildariell/btc-race-4h-1201-v3/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
 Bounty page: https://make.fun/bounty/btc-race-4h-20261201-1000
 
 ## Strategy
